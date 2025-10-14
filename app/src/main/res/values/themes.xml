@@ -1,0 +1,115 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ActividadSensoresClase." parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.ActividadSensoresClase" parent="Base.Theme.ActividadSensoresClase." />
+
+    <!-- Header styles -->
+    <style name="MissionTitle">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="SensorsSubtitle">
+        <item name="android:textColor">#D0D7FF</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Sensor card styles - Note: CardView attributes must be defined in layout -->
+
+    <!-- Sensor title styles -->
+    <style name="SensorTitle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="AccelerometerTitle" parent="SensorTitle">
+        <item name="android:textColor">#E8FFF1</item>
+    </style>
+
+    <style name="GyroscopeTitle" parent="SensorTitle">
+        <item name="android:textColor">#F1E8FF</item>
+    </style>
+
+    <style name="MagnetometerTitle" parent="SensorTitle">
+        <item name="android:textColor">#E6FAFF</item>
+    </style>
+
+    <!-- Reading styles -->
+    <style name="SensorReading">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <!-- Status styles -->
+    <style name="SensorStatus">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@drawable/bg_status</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="AccelerometerStatus" parent="SensorStatus">
+        <item name="android:textColor">#0CE67B</item>
+    </style>
+
+    <style name="GyroscopeStatus" parent="SensorStatus">
+        <item name="android:textColor">#C9A7FF</item>
+    </style>
+
+    <style name="MagnetometerStatus" parent="SensorStatus">
+        <item name="android:textColor">#7FE9FF</item>
+    </style>
+
+    <!-- Precision styles -->
+    <style name="SensorPrecision">
+        <item name="android:textSize">15sp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@drawable/bg_status_soft</item>
+    </style>
+
+    <style name="AccelerometerPrecision" parent="SensorPrecision">
+        <item name="android:textColor">#A5F5CE</item>
+    </style>
+
+    <style name="GyroscopePrecision" parent="SensorPrecision">
+        <item name="android:textColor">#E4D6FF</item>
+    </style>
+
+    <style name="MagnetometerPrecision" parent="SensorPrecision">
+        <item name="android:textColor">#C2F4FF</item>
+    </style>
+
+    <!-- Error message style -->
+    <style name="SensorError">
+        <item name="android:textColor">#FFB3B3</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:background">@drawable/bg_chip_error</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+    <!-- Sensor attributes styles -->
+    <style name="SensorAttributesTitle">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+    </style>
+
+    <style name="SensorAttribute">
+        <item name="android:textColor">#CCCCCC</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:layout_marginBottom">2dp</item>
+    </style>
+</resources>
